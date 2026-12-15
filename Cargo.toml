@@ -6,3 +6,4 @@ license = "MIT OR Apache-2.0"
 description = "Composition root binary for the pandion observability service"
 
 [dependencies]
+pandion-core = { version = "0.1.0", path = "../pandion-core" }
